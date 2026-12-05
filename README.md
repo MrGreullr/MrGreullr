@@ -80,7 +80,7 @@ The live production digital platform for **Promotion Immobilière El-Ofok** (pre
 ---
 
 ### 3. Web-Vitrines Boilerplate (`Website_Vetrine`)
-**Live Demo:** [website-vetrine.runasp.net](http://website-vetrine.runasp.net/) | **Repository:** `MrGreullr/Website_Vetrine`  
+**Live Demo:** [website-vetrine.runasp.net](https://website-vetrine.runasp.net/) | **Repository:** `MrGreullr/Website_Vetrine`  
 *Domain-Agnostic Enterprise Showcase, CMS & Governance Foundation*
 
 <p align="center">
@@ -89,10 +89,15 @@ The live production digital platform for **Promotion Immobilière El-Ofok** (pre
 
 A reusable, domain-agnostic full-stack foundation built for rapidly shipping **Enterprise Showcases**, white-label digital storefronts, and governance backoffice portals while preserving full Clean Architecture separation.
 
-* **Tech Stack:** **.NET 9/10** Clean Architecture (Minimal APIs), **Entity Framework Core** (PostgreSQL / SQL Server), **React 19** (TypeScript, Vite, Tailwind CSS 4, Zustand, `react-i18next`), **SignalR**, **MailKit**.
+* **Tech Stack:** **.NET 10** Clean Architecture (Minimal APIs), **Entity Framework Core** (PostgreSQL / SQL Server), **React 19** (TypeScript, Vite, Tailwind CSS 4, Zustand, `react-i18next`), **SignalR**, **MailKit**.
 * **Dynamic White-Label Theme Studio & CMS:** Includes live curated theme presets (*Onyx Minimal*, *Executive Slate*, *Emerald Luxury*, *Champagne Warm*, *Sapphire Tech*) with instant CSS variable injection (`0ms` FOUC hydration), paired with a **Site Content Control Panel** editing storefront copy and media in **EN / FR / AR (native RTL)** without redeploying.
 * **Media Optimization Pipeline:** Multi-provider storage abstraction (Local Disk, Azure Blob, AWS S3 / Cloudflare R2) with automated background WebP compression (`Q=78`), EXIF/GPS stripping, responsive `srcset` generation, and real-time disk quota telemetry.
+* **Verified PageSpeed & Production Performance:** Audited across all 6 production routes (`/`, `/catalog`, `/catalog/sample-project-alpha`, `/about`, `/actualites`, `/contact`) achieving **100 Desktop Performance** (`0.2–0.6s` LCP, `0–30ms` TBT), **96–100 Mobile Performance** (`0.9s` FCP, `0.001` CLS via SSR pre-hydration hero shell & WebP `Q=78` `srcset`), **100 Best Practices** (HTTPS + HSTS + COOP + strict `script-src 'self'`), and **100 SEO & Agentic** (SSR Meta + Schema.org), with bundle payload reduced **71%** (`165.3 KB → 47.4 KB gz`) via on-demand locale chunks & lazy auth SignalR.
 * **Cryptographic Security & Testing:** FIDO2/WebAuthn passkeys, TOTP 2FA, granular RBAC matrix, HKDF AES-256-GCM column encryption, dual sequential **SHA-256 hash-chained Security & Data Audit Ledgers** with integrity verification, and **205 automated xUnit / NetArchTest tests**.
+
+<p align="center">
+  <img src="./Resources/website-vitrine/linkedin-pagespeed-showcase.png" width="850" alt="Enterprise Showcase PageSpeed Performance Benchmark" />
+</p>
 
 <details>
 <summary>📸 <strong>Explore Web-Vitrines Storefront & Backoffice Captures (1920×1080 Viewport)</strong></summary>
