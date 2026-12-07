@@ -162,12 +162,49 @@ An agency communication platform and internal operations headquarters built on a
 
 ---
 
+### 5. Monalisa Platform — Multi-Vendor Creative & Services Marketplace *(In Active Development)*
+**Live Demo:** [monaliza.runasp.net](http://monaliza.runasp.net/) | **Repository:** `MrGreullr/Monalisa`  
+*Algeria's Multi-Vendor Creative Directory, Escrow Token Economy & Enterprise Admin Workbench*
+
+<p align="center">
+  <img src="./Resources/monalisa/monalisa-hero.png" width="850" alt="Monalisa Marketplace Hero Preview" />
+</p>
+
+Monalisa is a modular monolithic multi-vendor services marketplace and creative directory tailored for Algeria's 69 Wilayas, combining geo-targeted vendor storefronts with an escrow-backed token economy, Chargily e-Pay v2 integration, and enterprise governance.
+
+* **Tech Stack:** **.NET 10** Clean Architecture (Minimal APIs, Modular Monolith), **Entity Framework Core 10** (SQL Server & PostgreSQL), **React 19** (TypeScript 6, Vite, Tailwind CSS v4, Zustand, `react-i18next`), **SignalR**, **Serilog**.
+* **Escrow Token Economy & Sponsorship Governance:** Vendors purchase DZD Token Packs via **Chargily Pay v2 (EDAHABIA / CIB)** or Bank/CCP transfer, spend tokens on Listing/Portfolio Slot Extensions, and submit tiered **Sponsorships** (`Bronze`, `Silver`, `Gold`, `Platinum`) and **Super Deals** using an escrow-on-approval ledger (`AvailableBalance` + `HeldBalance`) reviewed by Admins and Moderators.
+* **Admin Monetization, Sales Campaigns & Notifications:** Dedicated `/admin/monetization` workbench for configuring Token DZD rates, boost costs over period, automated/promo-code sales campaigns with immutable checkout snapshots, bulk vendor token giveaways, and real-time role/permission-targeted SignalR notifications.
+* **Enterprise CMS, Media & Security:** Trilingual `EN / FR / AR (RTL)` **Site Content Control Panel**, SuperAdmin Payment Gateways configuration (`/admin/settings?tab=payments`), Cloudflare R2/S3 direct presigned media pipeline with WebP conversion, RBAC permissions matrix, TOTP 2FA, and **SHA-256 SIEM & Data Audit Ledgers** backed by automated xUnit and Vitest test suites.
+
+<details>
+<summary>📸 <strong>Explore Monalisa Feature Captures (1920×1080 Viewport)</strong></summary>
+<br />
+
+| Multi-Vendor Creative Marketplace | Vendor Token Wallet & Escrow Promotions |
+| :---: | :---: |
+| <img src="./Resources/monalisa/monalisa-marketplace.png" alt="Monalisa Marketplace Catalog" /> | <img src="./Resources/monalisa/monalisa-vendor-tokens.png" alt="Vendor Token Wallet and Promotions" /> |
+| *Geo-targeted creative directory across Algeria's 69 Wilayas with category filtering and priority-ranked sponsored listings.* | *Vendor dashboard displaying Token Wallet balances (Available, Held in Escrow, Lifetime Spent), Token Packs, Sponsorships, and Slot Extensions.* |
+
+| Admin Token Pricing & Tiered Boost Governance | SuperAdmin Chargily e-Pay & Bank Transfer Config |
+| :---: | :---: |
+| <img src="./Resources/monalisa/monalisa-admin-monetization.png" alt="Admin Token Prices and Tiered Boost Costs" /> | <img src="./Resources/monalisa/monalisa-admin-payments.png" alt="SuperAdmin Payment Gateways Configuration" /> |
+| *Granular control over DZD-to-Token pack pricing, Sponsorship tier costs over period, priority boosts, campaigns, and giveaways.* | *Encrypted runtime configuration for Chargily Pay (Sandbox/Live + Webhook Secret) and Algerian CCP / Bank Transfer instructions.* |
+
+| Live Trilingual Site Content CMS (`EN / FR / AR`) |
+| :---: |
+| <img src="./Resources/monalisa/monalisa-admin-cms.png" width="700" alt="Monalisa Trilingual Site Content CMS" /> |
+| *Zero-redeploy storefront editor supporting native Arabic RTL, French, and English copy alongside the WebP media library.* |
+
+</details>
+
+---
+
 ## 📦 Additional Engineering Repositories
 
 | Repository | Domain | Tech Stack & Highlights |
 | :--- | :--- | :--- |
 | **`MrGreullr/fruit-distribution`** *(Verified locally)* | Wholesale Agricultural ERP & Tablet POS | **.NET 10 + React 19 + shadcn/ui**; tablet PIN & admin auth, purchase/sales tickets, basket tare & net weight engine, lot accumulation, customer/supplier debt ledgers (`53` xUnit test methods). |
-| **`MrGreullr/Monalisa`** | Multi-Vendor Creative & Media Marketplace | **Digital Smile Engine (.NET + React + Zustand)**; 7 creative/media categories across Algerian Wilayas, geo-targeted discovery, sponsored ad tracking, content-hash WebP media pipeline (`158` xUnit test methods). |
 | **`MrGreullr/C-HR-Manager`** | HR & Attendance Alpha Baseline | Foundational **ASP.NET Core** labor compliance prototype implementing Algerian shift patterns, leave accruals, RTT ledgers, and attendance processing that evolved into Colynex. |
 
 ---
