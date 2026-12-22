@@ -93,7 +93,7 @@ Colynex is a modular monolithic HR, biometric attendance, and statutory payroll 
 
 </details>
 
----
+<!-- ---
 
 ### 4. Additional Shipped & Active Projects
 
@@ -102,7 +102,7 @@ Colynex is a modular monolithic HR, biometric attendance, and statutory payroll 
 | **Promotion Immobilière El-Ofok** ([elofokpromotion.com](https://elofokpromotion.com/)) | Live Production *(Private Source)* | **.NET 10 + PostgreSQL + React 19 + Docker/Dokploy**; multi-criteria residence catalog, side-by-side comparator, interactive room-hotspot blueprint inspector, Schema.org JSON-LD SEO. |
 | **Monalisa Platform** ([monaliza.runasp.net](http://monaliza.runasp.net/)) | Active Development *(Private Source)* | **.NET 10 + EF Core 10 (SQL Server & PostgreSQL) + React 19**; multi-vendor services marketplace, escrow token wallet, Chargily Pay v2 integration, SignalR notifications, `EN/FR/AR (RTL)`. |
 | **Colynex Services HQ** | Internal / Private | **.NET 10 + React 19 + Tailwind v4**; 4-module agency platform with 8-stage inquiry CRM, scope/budget estimator, and CMS. |
-| **`MrGreullr/C-HR-Manager`** | Alpha Baseline | Foundational **ASP.NET Core** HR & attendance prototype that evolved into Colynex. |
+| **`MrGreullr/C-HR-Manager`** | Alpha Baseline | Foundational **ASP.NET Core** HR & attendance prototype that evolved into Colynex. | -->
 
 ---
 
